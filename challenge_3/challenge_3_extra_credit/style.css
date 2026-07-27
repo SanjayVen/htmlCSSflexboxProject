@@ -1,0 +1,30 @@
+h1 { 
+  font-family: Helvetica; 
+  text-align: center; 
+}
+
+img { 
+  width: 100px; 
+}
+
+#big_div { 
+  margin: auto; 
+  border: 5px solid black; 
+  width: 516px; 
+}
+
+
+#a, #e {
+  display: flex;
+}
+
+#b {
+  display: flex;
+  justify-content: space-between;
+}
+
+/* Stack the side images vertically */
+#c, #d {
+  display: flex;
+  flex-direction: column;
+}
